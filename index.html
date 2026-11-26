@@ -18,11 +18,13 @@
 @font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5.3.0/files/cormorant-garamond-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5.3.0/files/cormorant-garamond-latin-500-normal.woff2) format('woff2')}
 @font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5.3.0/files/cormorant-garamond-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:700;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5.3.0/files/cormorant-garamond-latin-700-normal.woff2) format('woff2')}
 @font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5.3.0/files/cormorant-garamond-latin-400-italic.woff2) format('woff2')}
 @font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5.3.0/files/cormorant-garamond-latin-500-italic.woff2) format('woff2')}
 @font-face{font-family:'Cinzel';font-style:normal;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/cinzel@5.3.0/files/cinzel-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Cinzel';font-style:normal;font-weight:500;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/cinzel@5.3.0/files/cinzel-latin-500-normal.woff2) format('woff2')}
 @font-face{font-family:'Cinzel';font-style:normal;font-weight:600;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/cinzel@5.3.0/files/cinzel-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:700;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/cinzel@5.3.0/files/cinzel-latin-700-normal.woff2) format('woff2')}
 @font-face{font-family:'Tiro Devanagari Sanskrit';font-style:normal;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/tiro-devanagari-sanskrit@5.3.0/files/tiro-devanagari-sanskrit-devanagari-400-normal.woff2) format('woff2');unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09}
 
 /* ==========================================================
@@ -76,6 +78,7 @@ a,button{font:inherit;color:inherit}
 .section-head{max-width:620px;margin:0 auto;text-align:center}
 .section-title{font:400 clamp(2.7rem,11vw,4.4rem)/1.2 var(--script);margin-top:4px}
 .section-lede{font:italic 500 clamp(1.1rem,3.8vw,1.3rem)/1.5 var(--serif);color:rgba(248,243,230,.85)}
+.detail-line{max-width:26ch;margin-left:auto;margin-right:auto;font:700 clamp(.9rem,3.7vw,1.06rem)/1.55 var(--caps);letter-spacing:.1em;text-transform:uppercase;color:var(--gold-pale);text-wrap:balance}
 .rv{opacity:0;transform:translateY(18px);transition:opacity 1s var(--ease) var(--d,0s),transform 1s var(--ease) var(--d,0s)}
 .in-view .rv,.rv.in-view{opacity:1;transform:none}
 
@@ -222,12 +225,12 @@ body.revealed .toran{transform:none}
 .name{display:block;width:fit-content;margin:0 auto;padding:.06em .3em;font:400 clamp(2.15rem,9.3vw,4.3rem)/1.2 var(--script)}
 .amp{display:block;margin:2px 0;font:italic 400 clamp(1.5rem,5.5vw,2.2rem)/1 var(--serif);color:var(--gold)}
 .invite-msg{max-width:30ch;margin:18px auto 0;font:italic 500 clamp(1.15rem,4.3vw,1.42rem)/1.55 var(--serif);color:rgba(248,243,230,.92);text-wrap:balance}
-.date-block{display:grid;grid-template-columns:1fr auto 1fr;align-items:stretch;gap:clamp(10px,3vw,22px);max-width:430px;margin:28px auto 8px;font:500 clamp(.6rem,2.3vw,.75rem)/1.5 var(--caps);letter-spacing:.24em;text-transform:uppercase;color:var(--gold-light)}
+.date-block{display:grid;grid-template-columns:1fr auto 1fr;align-items:stretch;gap:clamp(10px,3vw,22px);max-width:430px;margin:28px auto 8px;font:700 clamp(.68rem,2.8vw,.84rem)/1.35 var(--caps);letter-spacing:.14em;text-transform:uppercase;text-align:center;color:var(--gold-pale)}
 .date-block span{display:flex;align-items:center;justify-content:center;padding:10px 0;border-top:1px solid rgba(201,162,74,.5);border-bottom:1px solid rgba(201,162,74,.5)}
-.date-block strong{align-self:center;font:500 clamp(2.8rem,12vw,4.2rem)/1 var(--serif);font-variant-numeric:lining-nums;letter-spacing:0;color:var(--gold-pale)}
-.time-line{font:italic 500 clamp(1.1rem,4vw,1.3rem)/1.4 var(--serif);color:var(--gold-light)}
-.venue-name{margin-top:18px;font:italic 500 clamp(1.4rem,5vw,1.75rem)/1.25 var(--serif);color:var(--ivory)}
-.venue-city{margin-top:4px;font:500 .68rem/1.6 var(--caps);letter-spacing:.34em;text-transform:uppercase;color:var(--gold-light)}
+.date-block strong{align-self:center;font:700 clamp(2.9rem,12.5vw,4.4rem)/1 var(--serif);font-variant-numeric:lining-nums;letter-spacing:0;color:var(--gold-pale)}
+.time-line{margin-top:4px;font:700 clamp(.98rem,4vw,1.15rem)/1.4 var(--caps);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-pale)}
+.venue-name{margin-top:18px;font:700 clamp(1.65rem,6.4vw,2.05rem)/1.2 var(--serif);color:var(--ivory)}
+.venue-city{margin-top:6px;font:700 .8rem/1.6 var(--caps);letter-spacing:.24em;text-transform:uppercase;color:var(--gold-light)}
 .h-in{opacity:0;transform:translateY(18px)}
 body.revealed .h-in{animation:rise 1.2s var(--ease) forwards;animation-delay:calc(var(--i,0) * .14s + .15s)}
 @keyframes rise{to{opacity:1;transform:none}}
@@ -282,12 +285,12 @@ body.revealed .write{animation:write 1.9s cubic-bezier(.5,0,.3,1) forwards,shimm
 .kf-icon{width:62px;height:62px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 50% 40%,var(--em-700),var(--em-950));box-shadow:0 0 0 1px var(--gold),0 0 0 5px var(--paper),0 0 0 6px rgba(143,108,36,.4),0 10px 20px -8px rgba(5,46,34,.5)}
 .kf-icon svg{width:38px;height:38px;overflow:visible}
 .kf-icon .flame{transform:none;opacity:1;animation:flicker 1.4s ease-in-out infinite alternate}
-.kf-time{margin-top:8px;font:500 .64rem/1.5 var(--caps);letter-spacing:.26em;text-transform:uppercase;color:var(--gold-deep)}
-.kf h3{font:600 clamp(1.45rem,5vw,1.75rem)/1.15 var(--serif);color:var(--em-900)}
+.kf-time{margin-top:10px;font:700 clamp(.8rem,3.3vw,.92rem)/1.4 var(--caps);letter-spacing:.1em;text-transform:uppercase;color:var(--em-900)}
+.kf h3{font:700 clamp(1.5rem,5.2vw,1.8rem)/1.15 var(--serif);color:var(--em-900)}
 .kf-link{position:relative;margin-top:31px;width:clamp(36px,12vw,90px);height:1px;background:linear-gradient(90deg,transparent,var(--gold-deep) 20%,var(--gold-deep) 80%,transparent)}
 .kf-link::after{content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;transform:translate(-50%,-50%) rotate(45deg);background:var(--gold-deep)}
 .kirtan-where{padding-top:22px;border-top:1px solid rgba(143,108,36,.25)}
-.kirtan-address{max-width:24ch;margin:6px auto 0;font:500 clamp(1.25rem,4.5vw,1.5rem)/1.45 var(--serif);color:var(--ink)}
+.kirtan-address{max-width:24ch;margin:6px auto 0;font:700 clamp(1.3rem,4.7vw,1.55rem)/1.4 var(--serif);font-variant-numeric:lining-nums;color:var(--ink)}
 .kirtan-actions{display:flex;flex-direction:column;gap:12px;max-width:400px;margin:26px auto 0}
 .btn-ink{background:transparent;color:var(--em-900);border-color:rgba(5,46,34,.4)}
 .btn-ink:hover{background:rgba(5,46,34,.06)}
@@ -311,8 +314,8 @@ body.revealed .write{animation:write 1.9s cubic-bezier(.5,0,.3,1) forwards,shimm
 @keyframes flicker{0%{transform:scale(1) rotate(-2deg)}30%{transform:scale(1.06,.95) rotate(2deg)}60%{transform:scale(.95,1.06) rotate(-1deg)}100%{transform:scale(1.03,.98) rotate(1.5deg)}}
 .tl-card{padding:18px 20px 20px;border:1px solid rgba(201,162,74,.2);border-radius:4px;background:rgba(248,243,230,.035);opacity:.4;transform:translateX(12px);transition:opacity .8s ease,transform .8s var(--ease),border-color .8s ease,background-color .8s ease}
 .tl-item.lit .tl-card{opacity:1;transform:none;border-color:rgba(201,162,74,.5);background:rgba(248,243,230,.06)}
-.tl-time{font:500 .68rem/1.6 var(--caps);letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
-.tl-card h3{margin-top:4px;font:600 clamp(1.5rem,5.4vw,1.85rem)/1.2 var(--serif);color:var(--ivory)}
+.tl-time{font:700 .84rem/1.5 var(--caps);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-light)}
+.tl-card h3{margin-top:4px;font:700 clamp(1.5rem,5.4vw,1.85rem)/1.2 var(--serif);color:var(--ivory)}
 .tl-hindi{margin-top:2px;font-size:1.05rem;line-height:1.5;color:var(--gold-light)}
 .tl-text{margin-top:8px;font-size:1.06rem;line-height:1.5;color:rgba(248,243,230,.72)}
 
@@ -364,8 +367,8 @@ body.revealed .write{animation:write 1.9s cubic-bezier(.5,0,.3,1) forwards,shimm
 .eyebrow-ink{color:var(--gold-deep)}
 .title-ink{color:var(--em-900)}
 .ornament-ink{color:var(--gold-deep)}
-.address{max-width:32ch;margin:0 auto;font:500 1.2rem/1.55 var(--serif);color:var(--ink)}
-.venue-when{margin-top:10px;font:italic 500 1.15rem/1.5 var(--serif);color:var(--muted)}
+.address{max-width:32ch;margin:0 auto;font:700 1.25rem/1.5 var(--serif);font-variant-numeric:lining-nums;color:var(--ink)}
+.venue-when{margin-top:14px;font:700 clamp(.88rem,3.5vw,1rem)/1.55 var(--caps);letter-spacing:.1em;text-transform:uppercase;color:var(--em-900)}
 .venue-actions{max-width:400px;margin:30px auto 0}
 .hint{margin-top:10px;font:italic 500 1rem/1.4 var(--serif);color:var(--muted)}
 .link-alt{display:inline-block;margin-top:14px;padding:4px 2px;border-bottom:1px solid rgba(143,108,36,.5);font:600 .64rem/1.4 var(--caps);letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep);text-decoration:none}
@@ -378,7 +381,7 @@ body.revealed .write{animation:write 1.9s cubic-bezier(.5,0,.3,1) forwards,shimm
 .footer-mandala{z-index:-1;width:min(140vw,760px);left:50%;bottom:-40%;transform:translateX(-50%);opacity:.08}
 .footer-shubh{font-size:clamp(1.3rem,5vw,1.6rem);color:var(--gold-light)}
 .footer-names{margin-top:6px;font:400 clamp(2.6rem,10vw,3.6rem)/1.2 var(--script)}
-.footer-date{margin-top:8px;font:500 .72rem/1.6 var(--caps);letter-spacing:.38em;color:var(--gold-light)}
+.footer-date{margin-top:10px;font:700 .82rem/1.6 var(--caps);letter-spacing:.24em;color:var(--gold-light)}
 .bless-btn{margin-top:34px}
 .bless-note{min-height:1.6em;margin-top:14px;font:italic 500 1.12rem/1.5 var(--serif);color:var(--gold-pale);transition:opacity .5s}
 .footer-note{margin-top:18px;font-size:1rem;color:rgba(248,243,230,.55)}
@@ -654,7 +657,7 @@ body.revealed .write{animation:write 1.9s cubic-bezier(.5,0,.3,1) forwards,shimm
       <p class="eyebrow rv">The Auspicious Day</p>
       <h2 class="section-title gold-text rv" style="--d:.15s" id="cd-title">Counting Down to Forever</h2>
       <svg class="ornament rv" style="--d:.3s" aria-hidden="true"><use href="#flourish"/></svg>
-      <p class="section-lede rv" style="--d:.45s" data-bind="fullDate">Friday, 4 December 2026 · 6:30 PM</p>
+      <p class="section-lede detail-line rv" style="--d:.45s" data-bind="fullDate">Friday, 4 December 2026 · 6:30 PM</p>
     </div>
     <div class="arches" id="timer" role="timer" aria-label="Time until the wedding">
       <div class="arch"><span class="num" id="cd-d">00</span><span class="lbl">Days</span></div>
